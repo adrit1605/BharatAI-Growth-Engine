@@ -1,0 +1,6 @@
+{
+  "name": "BharatAI Growth Playbook",
+  "description": "Interactive playbook and growth strategy simulator for scaling AI platforms in the Indian market, designed for PMs, MBAs, and Growth Thinkers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
